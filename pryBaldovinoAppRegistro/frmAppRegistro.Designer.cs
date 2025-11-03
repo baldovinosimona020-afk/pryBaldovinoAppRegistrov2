@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmAppRegistro));
             lblFecha = new Label();
             lblPrecioUnit = new Label();
             lblCantidad = new Label();
@@ -47,9 +48,9 @@
             // 
             lblFecha.AutoSize = true;
             lblFecha.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblFecha.Location = new Point(20, 28);
+            lblFecha.Location = new Point(23, 37);
             lblFecha.Name = "lblFecha";
-            lblFecha.Size = new Size(56, 21);
+            lblFecha.Size = new Size(69, 28);
             lblFecha.TabIndex = 0;
             lblFecha.Text = "Fecha:";
             // 
@@ -57,9 +58,9 @@
             // 
             lblPrecioUnit.AutoSize = true;
             lblPrecioUnit.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblPrecioUnit.Location = new Point(20, 183);
+            lblPrecioUnit.Location = new Point(23, 244);
             lblPrecioUnit.Name = "lblPrecioUnit";
-            lblPrecioUnit.Size = new Size(120, 21);
+            lblPrecioUnit.Size = new Size(149, 28);
             lblPrecioUnit.TabIndex = 2;
             lblPrecioUnit.Text = "Precio unitario:";
             // 
@@ -67,9 +68,9 @@
             // 
             lblCantidad.AutoSize = true;
             lblCantidad.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblCantidad.Location = new Point(20, 134);
+            lblCantidad.Location = new Point(23, 179);
             lblCantidad.Name = "lblCantidad";
-            lblCantidad.Size = new Size(79, 21);
+            lblCantidad.Size = new Size(97, 28);
             lblCantidad.TabIndex = 3;
             lblCantidad.Text = "Cantidad:";
             // 
@@ -77,37 +78,41 @@
             // 
             lblProducto.AutoSize = true;
             lblProducto.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblProducto.Location = new Point(20, 85);
+            lblProducto.Location = new Point(23, 113);
             lblProducto.Name = "lblProducto";
-            lblProducto.Size = new Size(82, 21);
+            lblProducto.Size = new Size(100, 28);
             lblProducto.TabIndex = 4;
             lblProducto.Text = "Producto:";
             // 
             // dtpFecha
             // 
-            dtpFecha.Location = new Point(150, 26);
+            dtpFecha.Location = new Point(171, 35);
+            dtpFecha.Margin = new Padding(3, 4, 3, 4);
             dtpFecha.Name = "dtpFecha";
-            dtpFecha.Size = new Size(223, 23);
+            dtpFecha.Size = new Size(254, 27);
             dtpFecha.TabIndex = 10;
             // 
             // cboProducto
             // 
+            cboProducto.DropDownStyle = ComboBoxStyle.DropDownList;
             cboProducto.FormattingEnabled = true;
             cboProducto.Items.AddRange(new object[] { "Producto A", "Producto B", "Producto B" });
-            cboProducto.Location = new Point(150, 85);
+            cboProducto.Location = new Point(171, 113);
+            cboProducto.Margin = new Padding(3, 4, 3, 4);
             cboProducto.Name = "cboProducto";
-            cboProducto.Size = new Size(223, 23);
+            cboProducto.Size = new Size(254, 28);
             cboProducto.TabIndex = 11;
             cboProducto.TextChanged += cboProducto_TextChanged;
             // 
             // numCantidad
             // 
             numCantidad.Enabled = false;
-            numCantidad.Location = new Point(150, 137);
+            numCantidad.Location = new Point(171, 183);
+            numCantidad.Margin = new Padding(3, 4, 3, 4);
             numCantidad.Maximum = new decimal(new int[] { 50, 0, 0, 0 });
             numCantidad.Minimum = new decimal(new int[] { 5, 0, 0, 0 });
             numCantidad.Name = "numCantidad";
-            numCantidad.Size = new Size(110, 23);
+            numCantidad.Size = new Size(126, 27);
             numCantidad.TabIndex = 12;
             numCantidad.Value = new decimal(new int[] { 5, 0, 0, 0 });
             numCantidad.ValueChanged += numCantidad_ValueChanged;
@@ -115,19 +120,21 @@
             // txtPrecio
             // 
             txtPrecio.Enabled = false;
-            txtPrecio.Location = new Point(150, 185);
+            txtPrecio.Location = new Point(171, 247);
+            txtPrecio.Margin = new Padding(3, 4, 3, 4);
             txtPrecio.Mask = "000000";
             txtPrecio.Name = "txtPrecio";
-            txtPrecio.Size = new Size(110, 23);
+            txtPrecio.Size = new Size(125, 27);
             txtPrecio.TabIndex = 13;
             txtPrecio.TextChanged += txtPrecio_TextChanged;
             // 
             // btnRegistrar
             // 
             btnRegistrar.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnRegistrar.Location = new Point(329, 235);
+            btnRegistrar.Location = new Point(376, 313);
+            btnRegistrar.Margin = new Padding(3, 4, 3, 4);
             btnRegistrar.Name = "btnRegistrar";
-            btnRegistrar.Size = new Size(112, 25);
+            btnRegistrar.Size = new Size(128, 33);
             btnRegistrar.TabIndex = 14;
             btnRegistrar.Text = "Registrar";
             btnRegistrar.UseVisualStyleBackColor = true;
@@ -136,9 +143,10 @@
             // btnCancelar
             // 
             btnCancelar.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnCancelar.Location = new Point(211, 235);
+            btnCancelar.Location = new Point(241, 313);
+            btnCancelar.Margin = new Padding(3, 4, 3, 4);
             btnCancelar.Name = "btnCancelar";
-            btnCancelar.Size = new Size(112, 25);
+            btnCancelar.Size = new Size(128, 33);
             btnCancelar.TabIndex = 15;
             btnCancelar.Text = "Cancelar";
             btnCancelar.UseVisualStyleBackColor = true;
@@ -148,25 +156,25 @@
             // 
             lblResultado.AutoSize = true;
             lblResultado.BorderStyle = BorderStyle.Fixed3D;
-            lblResultado.Location = new Point(114, 295);
+            lblResultado.Location = new Point(130, 393);
             lblResultado.Name = "lblResultado";
-            lblResultado.Size = new Size(2, 17);
+            lblResultado.Size = new Size(2, 22);
             lblResultado.TabIndex = 16;
             // 
             // lblNuevoR
             // 
             lblNuevoR.AutoSize = true;
-            lblNuevoR.Location = new Point(20, 295);
+            lblNuevoR.Location = new Point(23, 393);
             lblNuevoR.Name = "lblNuevoR";
-            lblNuevoR.Size = new Size(88, 15);
+            lblNuevoR.Size = new Size(110, 20);
             lblNuevoR.TabIndex = 17;
             lblNuevoR.Text = "Nuevo registro:";
             // 
             // frmAppRegistro
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(498, 335);
+            ClientSize = new Size(569, 447);
             Controls.Add(lblNuevoR);
             Controls.Add(lblResultado);
             Controls.Add(btnCancelar);
@@ -179,7 +187,12 @@
             Controls.Add(lblCantidad);
             Controls.Add(lblPrecioUnit);
             Controls.Add(lblFecha);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            Icon = (Icon)resources.GetObject("$this.Icon");
+            Margin = new Padding(3, 4, 3, 4);
+            MaximizeBox = false;
             Name = "frmAppRegistro";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Registro compras";
             ((System.ComponentModel.ISupportInitialize)numCantidad).EndInit();
             ResumeLayout(false);
